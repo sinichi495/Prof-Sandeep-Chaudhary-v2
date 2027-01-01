@@ -122,33 +122,50 @@
   .sc-lab img { object-position:100% 100%; }
   .sc-recycler img { object-position:50% 25%; }
   .sc-brick-press img { object-position:50% 20%; }
+  .sc-student-group img { object-position:50% 40%; }
+  .sc-campus img { object-position:50% 85%; }
   .sc-simrol-group img { object-position:50% 75%; }
-  .sc-grid { display:grid; gap:5px; padding-top:5px; grid-template-columns:repeat(20,1fr); grid-template-rows:1fr 1fr 1fr 1fr; height:clamp(620px,68vw,1120px);
-    grid-template-areas:
-    "t t t t t t t t t p p p p p p w w w w w"
-    "t t t t t t t t t v v v v v v w w w w w"
-    "l l l l l l l s s s s s s s s m m m m m"
-    "c c c c c c c c g g g g g g r r r r r r"; }
-  .sc-team{grid-area:t} .sc-brick-press{grid-area:p} .sc-block-wall{grid-area:w} .sc-villagers-in-lab{grid-area:v} .sc-simrol-group{grid-area:s} .sc-lab{grid-area:l} .sc-brick-machine{grid-area:m} .sc-coloured-bricks{grid-area:c} .sc-gobair-brick{grid-area:g} .sc-recycler{grid-area:r}
+  .sc-band { display:grid; gap:5px; padding-top:5px; height:clamp(210px,25vw,400px); }
+  .sc-band h2 { writing-mode:vertical-rl; transform:rotate(180deg); margin:0; padding:10px 0; display:flex; align-items:center; justify-content:center; background:#1e5aa8; color:#fff; font-size:18px; line-height:1.2; font-weight:700; text-align:center; }
+  .sc-b2 h2 { background:#5b3a86; } .sc-b3 h2 { background:#2f6b2f; } .sc-b4 h2 { background:#9a4f12; }
+  .sc-b1 { grid-template-columns:44px 5fr 5fr 4fr; }
+  .sc-b2 { grid-template-columns:44px 5fr 6fr 3fr; }
+  .sc-b3 { grid-template-columns:44px 5fr 3fr 5fr; }
+  .sc-b4 { grid-template-columns:44px 5fr 3fr 3fr 3fr; }
   @media (max-width:768px) {
     .sc-title { flex-direction:column; padding:14px; } .sc-title h1 { font-size:34px; } .sc-title p { font-size:17px; }
     .sc-tile figcaption { font-size:13px; padding:4px 8px; }
-    .sc-grid { height:auto; grid-template-columns:1fr 1fr; grid-template-rows:none; grid-auto-rows:34vw; grid-template-areas:"t t" "t t" "p p" "p p" "w v" "w l" "s s" "c c" "m g" "m r"; }
+    .sc-band { height:auto; grid-template-columns:1fr 1fr; grid-auto-rows:34vw; }
+    .sc-band h2 { writing-mode:horizontal-tb; transform:none; grid-column:1/-1; padding:7px; font-size:16px; }
+    .sc-band { grid-template-rows:auto; } .sc-b1 figure:first-of-type,.sc-b2 figure:first-of-type,.sc-b3 figure:first-of-type { grid-column:1/-1; grid-row:span 2; }
   }
 </style>
 <section class="sc" aria-label="Sustainable Construction Research Group">
   <div class="sc-title"><h1>SCORE</h1><p>Sustainable COnstruction REsearch Group</p></div>
-  <div class="sc-grid">
+  <div class="sc-band sc-b1">
+    <h2>Our people</h2>
     <figure class="sc-tile sc-team"><img src="/images/collage/team.jpg" alt="SCORE research group members in the laboratory"><figcaption>Our team</figcaption></figure>
+    <figure class="sc-tile sc-villagers-in-lab"><img src="/images/collage/villagers-in-lab.jpg" alt="Villagers meeting the research group in the laboratory"><figcaption>Villagers in our lab</figcaption></figure>
+    <figure class="sc-tile sc-lab"><img src="/images/collage/lab.jpg" alt="Discussion beside the brick making machine in the laboratory"><figcaption>Our lab</figcaption></figure>
+  </div>
+  <div class="sc-band sc-b2">
+    <h2>Students and visitors</h2>
+    <figure class="sc-tile sc-student-group"><img src="/images/collage/student-group.jpg" alt="Prof. Chaudhary with a group of students"><figcaption>With visiting students</figcaption></figure>
+    <figure class="sc-tile sc-lab-visit"><img src="/images/collage/lab-visit.jpg" alt="Students listening during a visit to the laboratory"><figcaption>Student visit to our lab</figcaption></figure>
+    <figure class="sc-tile sc-campus"><img src="/images/collage/campus.jpg" alt="A group waving on the IIT Indore campus"><figcaption>On our campus</figcaption></figure>
+  </div>
+  <div class="sc-band sc-b3">
+    <h2>Rural technology</h2>
     <figure class="sc-tile sc-brick-press"><img src="/images/collage/brick-press.jpg" alt="Villagers operating a manual brick press"><figcaption>Brick making by villagers</figcaption></figure>
     <figure class="sc-tile sc-block-wall"><img src="/images/collage/block-wall.jpg" alt="Women beside a block wall during the Shramik Vikas programme"><figcaption>Shramik Vikas, Simrol</figcaption></figure>
-    <figure class="sc-tile sc-villagers-in-lab"><img src="/images/collage/villagers-in-lab.jpg" alt="Villagers meeting the research group in the laboratory"><figcaption>Villagers in our lab</figcaption></figure>
     <figure class="sc-tile sc-simrol-group"><img src="/images/collage/simrol-group.jpg" alt="Team and villagers at the Shramik Vikas training programme, Simrol"><figcaption>With the community, Simrol</figcaption></figure>
-    <figure class="sc-tile sc-lab"><img src="/images/collage/lab.jpg" alt="Discussion beside the brick making machine in the laboratory"><figcaption>Our lab</figcaption></figure>
+  </div>
+  <div class="sc-band sc-b4">
+    <h2>Products and machines</h2>
     <figure class="sc-tile sc-coloured-bricks"><img src="/images/collage/coloured-bricks.jpg" alt="Bricks with coloured top layers made from stone waste"><figcaption>Coloured bricks from stone waste</figcaption></figure>
-    <figure class="sc-tile sc-brick-machine"><img src="/images/collage/brick-machine.jpg" alt="Brick making machine in the laboratory"><figcaption>Brick machine</figcaption></figure>
     <figure class="sc-tile sc-gobair-brick"><img src="/images/collage/gobair-brick.jpg" alt="Lightweight brick made with GOBAiR, a foaming agent from cow dung"><figcaption>GOBAiR lightweight brick</figcaption></figure>
     <figure class="sc-tile sc-recycler"><img src="/images/collage/recycler.jpg" alt="Rotary drum machine for cleaning recycled aggregates"><figcaption>MAD Recycler</figcaption></figure>
+    <figure class="sc-tile sc-brick-machine"><img src="/images/collage/brick-machine.jpg" alt="Brick making machine in the laboratory"><figcaption>Brick machine</figcaption></figure>
   </div>
 </section>
 
