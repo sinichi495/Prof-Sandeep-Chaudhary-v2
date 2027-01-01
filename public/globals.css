@@ -2,22 +2,22 @@
    Global Variables & Root Styles
    ======================================== */
 :root {
-  /* Colors - Default Light Mode */
-  --primary-color: #1a375c;
-  --background-color: lightblue; /* AliceBlue - Light Bluish */
-  --text-color: #333;
-  --secondary-bg: #f2f9fc; /* Slightly darker light blue */
-  --footer-bg: #dbeafe; /* Light Blue Grey */
-  --header-bg: #ffffff;
-  --header-text: #333333;
-  --card-bg: #ffffff;
-  --border-color: #bfdbfe; /* Blue tint border */
-  
-  /* Table Colors */
-  --table-header-bg: #e0f2fe; /* Light Blue */
-  --table-row-hover: #f0f9ff;
-  --table-border: #bfdbfe;
-  --pagination-bg: #dbeafe;
+/* Colors - Default Light Mode */
+--primary-color: #2f5d34;       /* Forest Green */
+--background-color: #f3ead7;    /* Warm Beige */
+--text-color: #3b2a1a;           /* Dark Brown */
+--secondary-bg: #faf6ec;         /* Cream */
+--footer-bg: #e6dcc3;            /* Beige Grey */
+--header-bg: #faf6ec;            /* Cream */
+--header-text: #14532d;          /* Deep Green */
+--card-bg: #faf6ec;              /* Cream */
+--border-color: #d8cbb2;         /* Warm Beige Border */
+
+/* Table Colors */
+--table-header-bg: #e3f4e6;      /* Light Green */
+--table-row-hover: #f0f5e9;      /* Pale Green */
+--table-border: #d8cbb2;         /* Beige Border */
+--pagination-bg: #e6dcc3;        /* Beige */
 
   /* Spacing */
   --spacing-xs: clamp(0.5rem, 1vw, 0.75rem);
