@@ -54,19 +54,19 @@
 <%
   const firstBulletin = activeBulletins[0];
 
-  // SCORE earthy colour scheme
+  // SCORE soft green and earthy colour scheme
   let gradientColor;
 
   if (firstBulletin.color === 'red') {
-    gradientColor = '#a0452e, #803722';       // Terracotta
+    gradientColor = '#c9a18f, #a0452e';       // Soft terracotta
   } else if (firstBulletin.color === 'green') {
-    gradientColor = '#638b5b, #2f5d34';       // Forest green
+    gradientColor = '#a3c6a0, #7da77a';       // Soft sage green
   } else if (firstBulletin.color === 'orange') {
-    gradientColor = '#8a5a12, #6b4423';       // Earth brown
+    gradientColor = '#d9c39b, #b89558';       // Soft earth brown
   } else if (firstBulletin.color === 'purple') {
-    gradientColor = '#6b4423, #4b321e';       // Dark brown
+    gradientColor = '#b9aa9a, #8a7764';       // Muted brown
   } else {
-    gradientColor = '#2f5d34, #14532d';       // Default deep green
+    gradientColor = '#a3c6a0, #7da77a';       // Default soft sage green
   }
 
   const bulletinSpeed = firstBulletin.speed
@@ -76,7 +76,7 @@
 
 <div class="moving-bulletin"
      role="alert"
-     style="background: linear-gradient(45deg, <%= gradientColor %>);">
+     style="background: linear-gradient(90deg, <%= gradientColor %>);">
 
   <div class="bulletin-content"
        style="animation-duration: <%= bulletinSpeed %>;">
