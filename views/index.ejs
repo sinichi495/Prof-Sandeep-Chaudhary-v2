@@ -54,19 +54,19 @@
 <%
   const firstBulletin = activeBulletins[0];
 
-  // SCORE soft green and earthy colour scheme
+  // SCORE darker sage-green and earthy colour scheme
   let gradientColor;
 
   if (firstBulletin.color === 'red') {
     gradientColor = '#c9a18f, #a0452e';       // Soft terracotta
   } else if (firstBulletin.color === 'green') {
-    gradientColor = '#a3c6a0, #7da77a';       // Soft sage green
+    gradientColor = '#7da77a, #638b5b';       // Darker sage green
   } else if (firstBulletin.color === 'orange') {
     gradientColor = '#d9c39b, #b89558';       // Soft earth brown
   } else if (firstBulletin.color === 'purple') {
     gradientColor = '#b9aa9a, #8a7764';       // Muted brown
   } else {
-    gradientColor = '#a3c6a0, #7da77a';       // Default soft sage green
+    gradientColor = '#7da77a, #638b5b';       // Default darker sage green
   }
 
   const bulletinSpeed = firstBulletin.speed
